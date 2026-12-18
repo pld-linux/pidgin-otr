@@ -1,13 +1,14 @@
 Summary:	Off-The-Record Messaging plugin for pidgin
 Name:		pidgin-otr
-Version:	4.0.0
-Release:	4
+Version:	4.0.2
+Release:	1
 Source0:	http://otr.cypherpunks.ca/%{name}-%{version}.tar.gz
-# Source0-md5:	eadb953376acc474e56041d4c12aa2c8
+# Source0-md5:	7ef14e1334a4bc80e5d530f9a3cfc626
 License:	GPL
 Group:		Applications/Networking
 URL:		http://otr.cypherpunks.ca/
 BuildRequires:	gettext-tools
+BuildRequires:	intltool
 BuildRequires:	libgcrypt-devel >= 1.2.0
 BuildRequires:	libgpg-error-devel
 BuildRequires:	libotr-devel >= 4.0.0
