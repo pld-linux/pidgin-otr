@@ -45,7 +45,8 @@ rm -rf $RPM_BUILD_ROOT
 # libtool insists on creating this
 %{__rm} $RPM_BUILD_ROOT%{_libdir}/pidgin/pidgin-otr.la
 
-%{__rm} -r $RPM_BUILD_ROOT%{_datadir}/locale/my_MM
+%{__mv} $RPM_BUILD_ROOT%{_datadir}/locale/{my_MM,my}
+%{__mv} $RPM_BUILD_ROOT%{_datadir}/locale/{nb_NO,nb}
 
 %find_lang %{name}
 
