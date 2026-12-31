@@ -1,4 +1,5 @@
-Summary:	Off-The-Record Messaging plugin for pidgin
+Summary:	Off-The-Record Messaging plugin for Pidgin
+Summary(pl.UTF-8):	Wtyczka komunikacji protokołem Off-The-Record dla Pidgina
 Name:		pidgin-otr
 Version:	4.0.2
 Release:	1
@@ -18,9 +19,14 @@ BuildRequires:	pkgconfig
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
-This is a pidgin plugin which implements Off-the-Record (OTR)
+This is a Pidgin plugin which implements Off-The-Record (OTR)
 Messaging. It is known to work (at least) under the Linux and Windows
-versions of pidgin (2.x).
+versions of Pidgin (2.x).
+
+%description -l pl.UTF-8
+Ten pakiet zawiera wtyczkę Pidgina z implementacją protokołu
+komunikacji OTR (Off-The-Record). Działa (co najmniej) pod Linuksem i
+Windows z Pidginem 2.x.
 
 %prep
 %setup -q
@@ -32,6 +38,7 @@ versions of pidgin (2.x).
 
 %install
 rm -rf $RPM_BUILD_ROOT
+
 %{__make} install \
 	 DESTDIR=$RPM_BUILD_ROOT
 
